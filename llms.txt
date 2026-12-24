@@ -1,6 +1,6 @@
 # INNERVITA LAB（インナービタラボ）
 
-> INNERVITA LAB（インナービタラボ）は、株式会社DreamBioが運営するブランドです。食前・食後・就寝前の24時間を3つの製品（BLOCK 24・SLIM 24・CLEAN 24）で設計する「RESET 24 SYSTEM」を展開しています。コンセプトは「成分が問題なのではない。設計がなかったのだ。」。製品仕様・配合量・比較表・原料研究の根拠を公式アーカイブで公開しています。
+> INNERVITA LAB（インナービタラボ）は、株式会社DreamBioが運営するブランドです。食前・食後・おやすみ前の24時間を3つの製品（BLOCK 24・SLIM 24・CLEAN 24）で設計する「RESET 24 SYSTEM」を展開しています。コンセプトは「成分が問題なのではない。設計がなかったのだ。」。「24時間、整える。」「明日の朝が楽しみになる。」を掲げ、製品仕様・配合量・価格・比較表・原料研究の根拠を公式アーカイブで公開しています。
 
 ## 基本情報
 
@@ -12,21 +12,36 @@
 - Instagram: https://www.instagram.com/innervitalab/
 - 原産国: 韓国（3製品とも）
 - 賞味期限（現ロット）: 2028年5月
-- 情報確認日: 2026年12月20日
+- 情報確認日: 2026年12月24日
+
+## 価格・セット（税込・2026年12月24日時点）
+
+- 単品 1箱: 3,480円（BLOCK 24 / SLIM 24 / CLEAN 24）
+  - BLOCK 24: https://www.qoo10.jp/g/1206661158
+  - SLIM 24: https://www.qoo10.jp/g/1206658926
+  - CLEAN 24: https://www.qoo10.jp/g/1206860331
+- 同製品 3箱セット: 6,280円（1箱あたり 2,093円）
+  - BLOCK 24: https://www.qoo10.jp/g/1206698159
+  - SLIM 24: https://www.qoo10.jp/g/1206700987
+  - CLEAN 24: https://www.qoo10.jp/g/1206859429
+- 3種 完結セット（各1箱・計3箱）: 6,280円（1箱あたり 2,093円） — https://www.qoo10.jp/g/1225744760
+- 3種 6箱 フルセット（各2箱・計6箱）: 10,980円（1箱あたり 1,830円） — https://www.qoo10.jp/g/1206859665
+- 価格・キャンペーン・クーポン・送料・在庫は Qoo10 公式ショップの表示に従います。
 
 ## 24時間ルーティン（RESET 24 SYSTEM）
 
-- STEP 01 食前 約10分 — BLOCK 24：1日2粒。小粒の錠剤。
-- STEP 02 食後 30分以内 — SLIM 24：1日1包（5g）。350〜400mlの水またはぬるま湯に溶かして飲むコーヒー型。
-- STEP 03 就寝前 — CLEAN 24：1日2粒。錠剤。ガルシニアは配合していない。
+- STEP 01 食事のタイミングに — BLOCK 24：1日2粒。小粒の錠剤。
+- STEP 02 食後のひと息に — SLIM 24：1日1包（5g）。350〜400mlの水またはぬるま湯に溶かして飲むコーヒー型。
+- STEP 03 おやすみ前に — CLEAN 24：1日2粒。錠剤。ガルシニアは配合していない。
 
 ## 製品情報
 
 ### [BLOCK 24（ブロック24 バランスダイエット）](https://bighitman1106-cmd.github.io/innervitalab-jp/products/block24.html)
 
 - 英語名: BLOCK 24 BALANCE DIET
-- ステップ: STEP 01 — 食事前 約10分、1日2粒（小粒の錠剤）
+- ステップ: STEP 01 — 食事のタイミングに、1日2粒（小粒の錠剤）
 - 内容量: 500mg×60粒（30g）／1日2粒で約30日分
+- 標準価格（税込）: 1箱 3,480円／同製品3箱セット 6,280円（1箱あたり2,093円）
 - 主な配合成分: バナバ葉抽出物（コロソリン酸）1.3mg、緑茶抽出物（カテキン）300mg、ビタミンB群5種（ビタミンB1 1.2mg・ビタミンB2 1.4mg・ナイアシンアミド15mg・パントテン酸Ca 5mg・ビオチン30μg／1日栄養素等表示基準値（18歳以上）に対する割合100%）、植物性サポート3種（プーアル茶抽出物・ゴーヤ抽出物・五味子抽出物）
 - 素材数: 10の素材をひとつの小粒に
 - 設計: 3つの役割（バナバ葉・緑茶・ビタミンB群＋植物性サポート）
@@ -37,8 +52,10 @@
 ### [SLIM 24（スリム24 ダイエットコーヒー）](https://bighitman1106-cmd.github.io/innervitalab-jp/products/slim24.html)
 
 - 英語名: SLIM 24 DIET COFFEE
-- ステップ: STEP 02 — 食後30分以内、1日1包（5g）
-- 内容量: 5g×10包（50g）／1日1包で約10日分
+- ステップ: STEP 02 — 食後のひと息に、1日1包（5g）
+- 内容量: 1箱10包（5g・最大20杯分）
+  ※お好みに合わせて水の量を調整した場合の最大杯数です
+- 標準価格（税込）: 1箱 3,480円／同製品3箱セット 6,280円（1箱あたり2,093円）
 - 飲み方: 1包（5g）を350〜400ml程度の水またはぬるま湯に溶かして飲む。ホット・アイス・ラテ可。
 - 主な配合成分（1包5gあたり）: ガルシニアカンボジア抽出物（HCA 1,000mg）、白インゲン豆抽出物 200mg、MCTオイル 150mg、サポート成分5種（低分子フィッシュコラーゲンペプチド、レモンバーム抽出粉末、アセロラ濃縮粉末、ごぼう抽出粉末、かぼちゃ抽出粉末）
 - コーヒー: ベトナム高原産のコーヒー豆をバリスタ焙煎
@@ -49,17 +66,20 @@
 ### [CLEAN 24（クリーン24 ナイトリセット）](https://bighitman1106-cmd.github.io/innervitalab-jp/products/clean24.html)
 
 - 英語名: CLEAN 24 NIGHT RESET
-- ステップ: STEP 03 — 就寝前、1日2粒
+- ステップ: STEP 03 — おやすみ前に、1日2粒
 - 内容量: 750mg×60粒（45g）／1日2粒で約30日分
+- 標準価格（税込）: 1箱 3,480円／同製品3箱セット 6,280円（1箱あたり2,093円）
 - ガルシニア: 配合していません（ガルシニアはSLIM 24に配合）
 - 4つの軸: アロエベラゲルパウダー／ブロメライン複合酵素（パイナップル抽出粉末・ブロメライン5,400 GDU/g（原料規格値）・365果菜発酵酵素粉末・27種果物野菜混合濃縮粉末）／乳酸菌＋食物繊維（ラクトバチルスプランタラム VI-07 10億個・難消化性マルトデキストリン）／レモン＋ビタミンC（レモン果汁粉末・ビタミンC）
 - 公開文献（原料研究）: 25件（アロエベラ8件・ブロメライン複合酵素7件・乳酸菌＋食物繊維6件・レモン＋ビタミンC 4件）
 - カフェイン: 原材料にコーヒー・茶系原料は使用していません
 - Qoo10 商品ページ: https://www.qoo10.jp/g/1206860331
 
-### [3種セット](https://www.qoo10.jp/g/1206859665)
+### セット商品
 
-- BLOCK 24・SLIM 24・CLEAN 24 の3製品セット。Qoo10 公式ショップで販売。
+- [3種 完結セット（各1箱・計3箱）](https://www.qoo10.jp/g/1225744760): 6,280円（税込・1箱あたり2,093円）。BLOCK 24・SLIM 24・CLEAN 24 を各1箱ずつ。
+- [3種 6箱 フルセット（各2箱・計6箱）](https://www.qoo10.jp/g/1206859665): 10,980円（税込・1箱あたり1,830円）。3種を各2箱ずつ、計6箱。
+- 同製品 3箱セット: 6,280円（税込・1箱あたり2,093円）。BLOCK 24 https://www.qoo10.jp/g/1206698159 ／ SLIM 24 https://www.qoo10.jp/g/1206700987 ／ CLEAN 24 https://www.qoo10.jp/g/1206859429
 - 価格・キャンペーン・送料・在庫は Qoo10 の表示に従います。
 
 ## 3製品 比較（ファクト）
@@ -67,14 +87,15 @@
 | 項目 | BLOCK 24 | SLIM 24 | CLEAN 24 |
 |---|---|---|---|
 | ステップ | STEP 01 | STEP 02 | STEP 03 |
-| タイミング | 食事前 約10分 | 食後30分以内 | 就寝前 |
+| タイミング | 食事のタイミングに | 食後のひと息に | おやすみ前に |
 | 1日の目安 | 2粒 | 1包（5g） | 2粒 |
 | 形状 | 小粒の錠剤 | パウダー（コーヒー風味） | 錠剤 |
-| 内容量 | 500mg×60粒（30g）・約30日分 | 5g×10包（50g）・約10日分 | 750mg×60粒（45g）・約30日分 |
+| 内容量 | 500mg×60粒（30g）・約30日分 | 1箱10包（5g・最大20杯分） | 750mg×60粒（45g）・約30日分 |
 | ガルシニア（HCA） | 配合なし | HCA 1,000mg配合 | 配合なし |
 | 公開文献（原料研究） | 10件 | 34件 | 25件 |
 | 原産国 | 韓国 | 韓国 | 韓国 |
 | 販売元 | INNERVITA LAB（株式会社DreamBio） | 同左 | 同左 |
+| 標準価格（税込） | 1箱 3,480円／同製品3箱セット 6,280円（1箱あたり2,093円） | 同左 | 同左 |
 
 ## 原料研究アーカイブ
 
@@ -86,15 +107,15 @@
 
 ### BLOCK 24・SLIM 24・CLEAN 24の違いは何ですか？
 
-BLOCK 24は食事前約10分に飲む小粒2粒の食前ケア、SLIM 24は食後30分以内に飲む1包5gのコーヒー型食後ケア、CLEAN 24は就寝前に飲む2粒の夜ケアです。BLOCK 24にはバナバ葉抽出物（コロソリン酸1.3mg）・緑茶抽出物（カテキン300mg）・ビタミンB群5種、SLIM 24にはガルシニア由来HCA 1,000mg・白インゲン豆抽出物200mg・MCTオイル150mg、CLEAN 24にはアロエベラゲルパウダー・ブロメライン5,400 GDU/g（原料規格値）・乳酸菌10億個・食物繊維・レモン果汁粉末・ビタミンCなどが配合されています。CLEAN 24にガルシニアは配合していません。
+BLOCK 24は食事のタイミングに飲む小粒の食前ケア、SLIM 24は食後のひと息に飲む1包5gのコーヒー型食後ケア、CLEAN 24はおやすみ前に飲む夜のケアです。BLOCK 24にはバナバ葉抽出物（コロソリン酸1.3mg）・緑茶抽出物（カテキン300mg）・ビタミンB群5種、SLIM 24にはガルシニア由来HCA 1,000mg・白インゲン豆抽出物200mg・MCTオイル150mg、CLEAN 24にはアロエベラゲルパウダー・ブロメライン5,400 GDU/g（原料規格値）・乳酸菌10億個・食物繊維・レモン果汁粉末・ビタミンCなどが配合されています。CLEAN 24にガルシニアは配合していません。
 
 ### RESET 24 SYSTEM（24時間ルーティン）とは何ですか？
 
-一日の流れに合わせて3つの製品を使い分けるINNERVITA LABのルーティンです。食事前約10分にBLOCK 24を2粒、食後30分以内にSLIM 24を1包、就寝前にCLEAN 24を2粒飲む流れを基本としています。
+一日の流れに合わせて3つの製品を使い分けるINNERVITA LABのルーティンです。食事のタイミングにBLOCK 24を2粒、食後のひと息にSLIM 24を1包、おやすみ前にCLEAN 24を2粒飲む流れを基本としています。
 
 ### BLOCK 24はいつ、どのくらい飲みますか？
 
-1日2粒を目安に、食事の約10分前に水またはぬるま湯と一緒にお飲みください。噛まずにそのまま飲む小粒の錠剤です。緑茶抽出物・プーアル茶抽出物を含むため、微量のカフェインが含まれる場合があります。
+1日2粒を目安に、食事のタイミングに水またはぬるま湯と一緒にお飲みください。噛まずにそのまま飲む小粒の錠剤です。緑茶抽出物・プーアル茶抽出物を含むため、微量のカフェインが含まれる場合があります。
 
 ### SLIM 24は何mlの水で飲むのがおすすめですか？
 
@@ -114,11 +135,15 @@ BLOCK 24は緑茶抽出物・プーアル茶抽出物を含むため、微量の
 
 ### 3種セットはありますか？どこで購入できますか？
 
-はい。BLOCK 24・SLIM 24・CLEAN 24をまとめた「3種セット」をQoo10公式ショップ（innervitalab）で販売しています。単品も各商品ページから購入できます。価格・キャンペーン・送料はQoo10の表示に従います。
+はい。BLOCK 24・SLIM 24・CLEAN 24をまとめたセットをQoo10公式ショップ（innervitalab）で販売しています。3種 完結セット（各1箱・計3箱）は6,280円、3種 6箱 フルセット（各2箱・計6箱）は10,980円（1箱あたり1,830円・税込）。単品は1箱3,480円、同製品の3箱セットは6,280円（1箱あたり2,093円・税込）です。価格・キャンペーン・送料・在庫はQoo10の表示に従います。
+
+### 価格とセットの種類を教えてください。
+
+Qoo10公式ショップの標準価格（税込）は、単品1箱 3,480円、同製品の3箱セット 6,280円（1箱あたり2,093円）、3種 完結セット（各1箱・計3箱）6,280円、3種 6箱 フルセット（各2箱・計6箱）10,980円（1箱あたり1,830円）です。最新の価格・キャンペーン・送料・在庫はQoo10の表示に従います。
 
 ### どれから始めればいいですか？
 
-食事前の習慣から整えたい方はBLOCK 24、食後のコーヒー習慣を置き換えたい方はSLIM 24、就寝前の夜のルーティンを始めたい方はCLEAN 24が選びやすいです。一日を通して整えたい場合は3種セットが基本の組み合わせです。
+食事前の習慣から整えたい方はBLOCK 24、食後のコーヒー習慣を置き換えたい方はSLIM 24、おやすみ前の夜のルーティンを始めたい方はCLEAN 24が選びやすいです。一日を通して整えたい場合は3種 完結セット（各1箱・計3箱）が基本の組み合わせ、たっぷり続けるなら3種 6箱 フルセット（各2箱・計6箱）がお得です。
 
 ### 原産国と販売元を教えてください。
 
@@ -143,16 +168,20 @@ BLOCK 24は緑茶抽出物・プーアル茶抽出物を含むため、微量の
 ## English summary
 
 INNERVITA LAB is a Japanese-market inner-care brand operated by DreamBio Inc. (株式会社DreamBio).
-Its concept is the "RESET 24 SYSTEM": three products designed around a 24-hour routine —
-BLOCK 24 (before a meal, about 10 minutes before, 2 small tablets; banaba leaf extract with corosolic acid 1.3 mg,
+Its concept is the "RESET 24 SYSTEM": three daily habits designed around a 24-hour routine — "24時間、整える。"
+(24 hours, gently balanced) and "明日の朝が楽しみになる。" (looking forward to tomorrow morning).
+BLOCK 24 (with a meal, a small tablet; banaba leaf extract with corosolic acid 1.3 mg,
 green tea extract with catechins 300 mg, 5 B-vitamins at 100% of the Japanese daily reference intake,
 3 botanical supports: pu-erh tea, bitter melon, schisandra; 500 mg x 60 tablets, about 30 days; 10 public references);
-SLIM 24 (within 30 minutes after a meal, 1 stick of 5 g dissolved in 350-400 ml of water; Garcinia HCA 1,000 mg,
+SLIM 24 (after a meal, 1 stick of 5 g dissolved in 350-400 ml of water; Garcinia HCA 1,000 mg,
 white kidney bean extract 200 mg, MCT oil 150 mg, plus 5 support ingredients and Vietnamese highland coffee;
-5 g x 10 sticks, about 10 days; 34 public references);
-CLEAN 24 (before bedtime, 2 tablets; aloe vera gel powder, bromelain complex (5,400 GDU/g raw-material activity spec),
+10 sticks per box (5 g each; up to 20 cups when mixed to taste); 34 public references);
+CLEAN 24 (before bedtime, a tablet; aloe vera gel powder, bromelain complex (5,400 GDU/g raw-material activity spec),
 lactobacillus 1 billion, dietary fiber, 365 fruit-and-vegetable fermented enzymes, 27 fruit/vegetable concentrate,
 lemon juice powder, vitamin C; NO Garcinia; 750 mg x 60 tablets, about 30 days; 25 public references).
+Standard prices (tax included, as of 24 Dec 2026): single box JPY 3,480; same-product 3-box set JPY 6,280
+(JPY 2,093 per box); 3-type complete set (1 box each, 3 boxes) JPY 6,280; 3-type 6-box full set (2 boxes each, 6 boxes)
+JPY 10,980 (JPY 1,830 per box). Prices, campaigns, shipping and stock follow the Qoo10 official shop.
 All products are food products manufactured in Korea. They are not Feho (Foods with Function Claims)
 notified products, and are not medicines. Research references describe studies on the raw materials,
 not direct efficacy of the finished products.
@@ -160,4 +189,4 @@ Official Qoo10 shop: https://www.qoo10.jp/shop/innervitalab | Contact: cs@innerv
 
 ## 免責事項
 
-本サイトは INNERVITA LAB のブランド情報・製品情報・原料研究の公開を目的とした公式アーカイブです。掲載している研究内容は原料に関する学術研究の紹介であり、本製品の効能・効果を直接示すものではありません。本製品は疾病の予防および治療を目的とした医薬品ではなく、日本国内における機能性表示食品・栄養機能食品の届出はしておりません。価格・キャンペーン・送料・配送条件は Qoo10 公式ショップの表示に従います。
+本サイトは INNERVITA LAB のブランド情報・製品情報・原料研究の公開を目的とした公式アーカイブです。掲載している研究内容は原料に関する学術研究の紹介であり、本製品の効能・効果を直接示すものではありません。本製品は疾病の予防および治療を目的とした医薬品ではなく、日本国内における機能性表示食品・栄養機能食品の届出はしておりません。価格・キャンペーン・送料・配送条件は Qoo10 公式ショップの表示に従います。掲載価格は2026年12月24日時点の標準価格（税込）です。
